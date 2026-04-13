@@ -1,0 +1,41 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="8.688422999999998">
+<testsuite name="e2e\LoginTest.spec.ts" timestamp="2026-03-31T03:15:52.717Z" hostname="chromium" tests="1" failures="1" skipped="0" time="0.05" errors="0">
+<testcase name="Kapruka Login Feature › Valid user should login successfully" classname="e2e\LoginTest.spec.ts" time="0.05">
+<failure message="LoginTest.spec.ts:5:9 Valid user should login successfully" type="FAILURE">
+<![CDATA[  [chromium] › e2e\LoginTest.spec.ts:5:9 › Kapruka Login Feature › Valid user should login successfully 
+
+    SyntaxError: Error reading storage state from fixtures/auth/user-storage-state.json:
+    Unexpected end of JSON input
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\reports\test-artifacts\e2e-LoginTest-Kapruka-Logi-dc10f-r-should-login-successfully-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\reports\test-artifacts\e2e-LoginTest-Kapruka-Logi-dc10f-r-should-login-successfully-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    SyntaxError: Error reading storage state from fixtures/auth/user-storage-state.json:
+    Unexpected end of JSON input
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\reports\test-artifacts\e2e-LoginTest-Kapruka-Logi-dc10f-r-should-login-successfully-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\reports\test-artifacts\e2e-LoginTest-Kapruka-Logi-dc10f-r-should-login-successfully-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-artifacts\e2e-LoginTest-Kapruka-Logi-dc10f-r-should-login-successfully-chromium\trace.zip]]
+
+[[ATTACHMENT|..\test-artifacts\e2e-LoginTest-Kapruka-Logi-dc10f-r-should-login-successfully-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
